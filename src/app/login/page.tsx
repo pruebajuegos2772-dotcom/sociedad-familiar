@@ -54,23 +54,6 @@ export default async function LoginPage() {
             </div>
           </ActionForm>
         </div>
-
-   <div className="mt-6 rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-slate-300">
-          <p className="font-semibold text-white">Cuentas de prueba</p>
-          <ul className="mt-2 space-y-1">
-            <li>
-              🔐 Admin: <code className="text-emerald-300">admin</code> /{" "}
-              <code className="text-emerald-300">admin1234</code>
-            </li>
-            <li>
-              👤 Socio: <code className="text-emerald-300">maria</code> /{" "}
-              <code className="text-emerald-300">socio1234</code>
-            </li>
-          </ul>
-          <p className="mt-3 text-xs text-slate-400">
-            Cambia estas contraseñas en la sección Administración → Usuarios.
-          </p>
-        </div>
       </div>
     </main>
   );
