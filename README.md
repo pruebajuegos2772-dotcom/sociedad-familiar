@@ -74,4 +74,4 @@ Resumen rápido:
    *Administración → Usuarios → Cambiar contraseña de un usuario*.
 
 > Las sesiones se guardan en la base de datos, por lo que funcionan sin problemas en
-> las funciones serverless de Vercel.
+> las funciones serverless de Vercel....
